@@ -1,0 +1,2487 @@
+[
+  {
+    "audio_path": "data/أكرم/با.mp4",
+    "label": "با",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/با.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/بو.mp4",
+    "label": "بو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/بو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/بي.mp4",
+    "label": "بي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/بي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/تا.mp4",
+    "label": "تا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/تا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/تو.mp4",
+    "label": "تو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/تو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/تي.mp4",
+    "label": "تي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/تي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ثا.mp4",
+    "label": "ثا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ثا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ثو.mp4",
+    "label": "ثو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ثو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ثي.mp4",
+    "label": "ثي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ثي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/جا.mp4",
+    "label": "جا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/جا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/جو.mp4",
+    "label": "جو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/جو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/جي.mp4",
+    "label": "جي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/جي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حا.mp4",
+    "label": "حا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ا.mp4",
+    "label": "ا",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ب.mp4",
+    "label": "ب",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ب.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ت.mp4",
+    "label": "ت",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ت.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ث.mp4",
+    "label": "ث",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ث.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ج.mp4",
+    "label": "ج",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ج.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ح.mp4",
+    "label": "ح",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ح.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف خ.mp4",
+    "label": "خ",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف خ.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف د.mp4",
+    "label": "د",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف د.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ذ.mp4",
+    "label": "ذ",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ذ.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ر.mp4",
+    "label": "ر",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ر.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ز.mp4",
+    "label": "ز",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ز.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف س.mp4",
+    "label": "س",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف س.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ش.mp4",
+    "label": "ش",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ش.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ص.mp4",
+    "label": "ص",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ص.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ض.mp4",
+    "label": "ض",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ض.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ط.mp4",
+    "label": "ط",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ط.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ظ.mp4",
+    "label": "ظ",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ظ.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ع.mp4",
+    "label": "ع",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ع.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف غ.mp4",
+    "label": "غ",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف غ.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ف.mp4",
+    "label": "ف",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ف.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ق.mp4",
+    "label": "ق",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ق.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ك.mp4",
+    "label": "ك",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ك.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ل.mp4",
+    "label": "ل",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ل.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف م.mp4",
+    "label": "م",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف م.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ن.mp4",
+    "label": "ن",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ن.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ه.mp4",
+    "label": "ه",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ه.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف و.mp4",
+    "label": "و",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف و.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حرف ي.mp4",
+    "label": "ي",
+    "stage": 1,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حرف ي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حو.mp4",
+    "label": "حو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/حي.mp4",
+    "label": "حي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/حي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/خا.mp4",
+    "label": "خا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/خا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/خو.mp4",
+    "label": "خو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/خو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/خي.mp4",
+    "label": "خي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/خي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/دا.mp4",
+    "label": "دا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/دا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/دو.mp4",
+    "label": "دو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/دو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/دي.mp4",
+    "label": "دي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/دي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ذا.mp4",
+    "label": "ذا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ذا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ذو.mp4",
+    "label": "ذو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ذو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ذي.mp4",
+    "label": "ذي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ذي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/را.mp4",
+    "label": "را",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/را.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/رو.mp4",
+    "label": "رو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/رو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ري.mp4",
+    "label": "ري",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ري.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/زا.mp4",
+    "label": "زا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/زا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/زو.mp4",
+    "label": "زو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/زو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/زي.mp4",
+    "label": "زي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/زي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/سا.mp4",
+    "label": "سا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/سا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/سو.mp4",
+    "label": "سو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/سو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/سي.mp4",
+    "label": "سي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/سي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/شا.mp4",
+    "label": "شا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/شا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/شو.mp4",
+    "label": "شو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/شو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/شي.mp4",
+    "label": "شي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/شي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/صا.mp4",
+    "label": "صا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/صا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/صو.mp4",
+    "label": "صو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/صو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/صي.mp4",
+    "label": "صي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/صي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ضا.mp4",
+    "label": "ضا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ضا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ضو.mp4",
+    "label": "ضو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ضو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ضي.mp4",
+    "label": "ضي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ضي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/طا.mp4",
+    "label": "طا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/طا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/طو.mp4",
+    "label": "طو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/طو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/طي.mp4",
+    "label": "طي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/طي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ظا.mp4",
+    "label": "ظا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ظا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ظو.mp4",
+    "label": "ظو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ظو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ظي.mp4",
+    "label": "ظي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ظي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/عا.mp4",
+    "label": "عا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/عا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/عو.mp4",
+    "label": "عو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/عو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/عي.mp4",
+    "label": "عي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/عي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/غا.mp4",
+    "label": "غا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/غا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/غو.mp4",
+    "label": "غو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/غو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/غي.mp4",
+    "label": "غي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/غي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/فا.mp4",
+    "label": "فا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/فا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/فو.mp4",
+    "label": "فو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/فو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/في.mp4",
+    "label": "في",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/في.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/قا.mp4",
+    "label": "قا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/قا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/قو.mp4",
+    "label": "قو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/قو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/قي.mp4",
+    "label": "قي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/قي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/كا.mp4",
+    "label": "كا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/كا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/كو.mp4",
+    "label": "كو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/كو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/كي.mp4",
+    "label": "كي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/كي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/لا.mp4",
+    "label": "لا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/لا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/لو.mp4",
+    "label": "لو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/لو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/لي.mp4",
+    "label": "لي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/لي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ما.mp4",
+    "label": "ما",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ما.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/مو.mp4",
+    "label": "مو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/مو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/مي.mp4",
+    "label": "مي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/مي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/نا.mp4",
+    "label": "نا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/نا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/نو.mp4",
+    "label": "نو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/نو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ني.mp4",
+    "label": "ني",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ني.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/ها.mp4",
+    "label": "ها",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/ها.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/هو.mp4",
+    "label": "هو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/هو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/هي.mp4",
+    "label": "هي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/هي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/وا.mp4",
+    "label": "وا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/وا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/وو.mp4",
+    "label": "وو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/وو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/وي.mp4",
+    "label": "وي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/وي.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/يا.mp4",
+    "label": "يا",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/يا.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/يو.mp4",
+    "label": "يو",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/يو.mp4"
+  },
+  {
+    "audio_path": "data/أكرم/يي.mp4",
+    "label": "يي",
+    "stage": 2,
+    "speaker": "أكرم",
+    "path": "data/أكرم/يي.mp4"
+  },
+  {
+    "audio_path": "data/ماسة/جرف ج مضموم.aac",
+    "label": "جو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/جرف ج مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/ح ساكن .aac",
+    "label": "ح",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/ح ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/ح مفتوح .aac",
+    "label": "حا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/ح مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف الالف مضموم.aac",
+    "label": "او",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف الالف مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف الالف.aac",
+    "label": "ا",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف الالف.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف الباء مكسور .aac",
+    "label": "اي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف الباء مكسور .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف الف مكسور .aac",
+    "label": "اي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف الف مكسور .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف باء ساكت .aac",
+    "label": "ب",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف باء ساكت .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف باء مضموم .aac",
+    "label": "بو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف باء مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف باء مفتوح .aac",
+    "label": "با",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف باء مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ت ساكن.aac",
+    "label": "ت",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ت ساكن.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ت مضموم.aac",
+    "label": "تو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ت مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ت مفتوح .aac",
+    "label": "تا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ت مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ت مكسور .aac",
+    "label": "تي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ت مكسور .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ث ساكن .aac",
+    "label": "ث",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ث ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ث مضموم .aac",
+    "label": "ثو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ث مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ث مفتوح .aac",
+    "label": "ثا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ث مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ث مكسور.aac",
+    "label": "ثي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ث مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ج مفتوح .aac",
+    "label": "جا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ج مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ج مكسور .aac",
+    "label": "جي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ج مكسور .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف جيم ساكن .aac",
+    "label": "ج",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف جيم ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ح مضموم .aac",
+    "label": "حو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ح مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ح مكسور .aac",
+    "label": "حي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ح مكسور .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف خ ساكن.aac",
+    "label": "خ",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف خ ساكن.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف خ مضموم.aac",
+    "label": "خو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف خ مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف خ مفتوح.aac",
+    "label": "خا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف خ مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف خ مكسور.aac",
+    "label": "خي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف خ مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف د ساكن.aac",
+    "label": "د",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف د ساكن.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف د مضموم.aac",
+    "label": "دو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف د مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف د مفتوح .aac",
+    "label": "دا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف د مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف د مكسور.aac",
+    "label": "دي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف د مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ذ ساكن .aac",
+    "label": "ذ",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ذ ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ذ مضموم.aac",
+    "label": "ذو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ذ مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ذ مفتوح .aac",
+    "label": "ذا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ذ مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ذ مكسور.aac",
+    "label": "ذي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ذ مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ر مضموم.aac",
+    "label": "رو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ر مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ر مفتوح.aac",
+    "label": "را",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ر مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ر مكسور.aac",
+    "label": "ري",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ر مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف راء ساكن .aac",
+    "label": "ر",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف راء ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ز ساكن.aac",
+    "label": "ز",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ز ساكن.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ز مضموم .aac",
+    "label": "زو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ز مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ز مفتوح.aac",
+    "label": "زا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ز مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ز مكسور.aac",
+    "label": "زي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ز مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف س ساكن .aac",
+    "label": "س",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف س ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف س مضموم .aac",
+    "label": "سو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف س مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف س مفتوح .aac",
+    "label": "سا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف س مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف س مكسور.aac",
+    "label": "سي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف س مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ش ساكن.aac",
+    "label": "ش",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ش ساكن.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ش مضموم .aac",
+    "label": "شو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ش مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ش مفتوح.aac",
+    "label": "شا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ش مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ش مكسور.aac",
+    "label": "شي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ش مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ص ساكن.aac",
+    "label": "ص",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ص ساكن.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ص مضموم .aac",
+    "label": "صو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ص مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ص مفتوح .aac",
+    "label": "صا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ص مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ص مكسور.aac",
+    "label": "صي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ص مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ط ساكن .aac",
+    "label": "ط",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ط ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ط مضموم .aac",
+    "label": "طو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ط مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ط مفتوح.aac",
+    "label": "طا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ط مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ط مكسور .aac",
+    "label": "طي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ط مكسور .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ظ ساكن .aac",
+    "label": "ظ",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ظ ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ظ مضموم.aac",
+    "label": "ظو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ظ مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ظ مفتوح .aac",
+    "label": "ظا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ظ مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ظ مكسور.aac",
+    "label": "ظي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ظ مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ع ساكن .aac",
+    "label": "ع",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ع ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ع مضموم.aac",
+    "label": "عو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ع مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ع مفتوح.aac",
+    "label": "عا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ع مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ع مكسور.aac",
+    "label": "عي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ع مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف غ ساكن .aac",
+    "label": "غ",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف غ ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف غ مضموم.aac",
+    "label": "غو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف غ مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف غ مفتوح .aac",
+    "label": "غا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف غ مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف غ مكسور.aac",
+    "label": "غي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف غ مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ف ساكن .aac",
+    "label": "ف",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ف ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ف مضموم.aac",
+    "label": "فو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ف مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ف مكسور.aac",
+    "label": "في",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ف مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف فمفتوح.aac",
+    "label": "فا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف فمفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ق  ساكن .aac",
+    "label": "ق",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ق  ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ق مضموم.aac",
+    "label": "قو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ق مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ق مفتوح.aac",
+    "label": "قا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ق مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ق مكسور .aac",
+    "label": "قي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ق مكسور .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ك ساكن .aac",
+    "label": "ك",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ك ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ك مضموم.aac",
+    "label": "كو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ك مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ك مفتوح .aac",
+    "label": "كا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ك مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ك مكسور.aac",
+    "label": "كي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ك مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ل ساكن .aac",
+    "label": "ل",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ل ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ل مضموم .aac",
+    "label": "لو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ل مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ل مفتوح .aac",
+    "label": "لا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ل مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ل مكسور.aac",
+    "label": "لي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ل مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف م ساكن .aac",
+    "label": "م",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف م ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف م مضموم .aac",
+    "label": "مو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف م مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف م مفتوح.aac",
+    "label": "ما",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف م مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف م مكسور.aac",
+    "label": "مي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف م مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ن ساكن .aac",
+    "label": "ن",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ن ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ن مضموم.aac",
+    "label": "نو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ن مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ن مفتوح .aac",
+    "label": "نا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ن مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ن مكسور.aac",
+    "label": "ني",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ن مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ه ساكن .aac",
+    "label": "ه",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ه ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ه مضموم .aac",
+    "label": "هو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ه مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ه مفتو.aac",
+    "label": "ها",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ه مفتو.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ه مكسور.aac",
+    "label": "هي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ه مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف و ساكن .aac",
+    "label": "و",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف و ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف و مضموم .aac",
+    "label": "وو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف و مضموم .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف و مفتوح .aac",
+    "label": "وا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف و مفتوح .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف و مكسور.aac",
+    "label": "وي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف و مكسور.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ي ساكن .aac",
+    "label": "ي",
+    "stage": 1,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ي ساكن .aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ي مضموم.aac",
+    "label": "يو",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ي مضموم.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ي مفتوح.aac",
+    "label": "يا",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ي مفتوح.aac"
+  },
+  {
+    "audio_path": "data/ماسة/حرف ياء مكسور.aac",
+    "label": "يي",
+    "stage": 2,
+    "speaker": "ماسة",
+    "path": "data/ماسة/حرف ياء مكسور.aac"
+  },
+  {
+    "audio_path": "data/أنس/ا.m4a",
+    "label": "ا",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ا.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ب.m4a",
+    "label": "ب",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ب.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ت.m4a",
+    "label": "ت",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ت.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ث.m4a",
+    "label": "ث",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ث.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ج.m4a",
+    "label": "ج",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ج.m4a"
+  },
+  {
+    "audio_path": "data/أنس/حح.m4a",
+    "label": "ح",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/حح.m4a"
+  },
+  {
+    "audio_path": "data/أنس/خخ.m4a",
+    "label": "خ",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/خخ.m4a"
+  },
+  {
+    "audio_path": "data/أنس/د.m4a",
+    "label": "د",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/د.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ذ.m4a",
+    "label": "ذ",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ذ.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ر.m4a",
+    "label": "ر",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ر.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ز.m4a",
+    "label": "ز",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ز.m4a"
+  },
+  {
+    "audio_path": "data/أنس/سس.m4a",
+    "label": "س",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/سس.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ش.m4a",
+    "label": "ش",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ش.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ص.m4a",
+    "label": "ص",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ص.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ض.m4a",
+    "label": "ض",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ض.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ط.m4a",
+    "label": "ط",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ط.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ظ.m4a",
+    "label": "ظ",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ظ.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ع.m4a",
+    "label": "ع",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ع.m4a"
+  },
+  {
+    "audio_path": "data/أنس/غ.m4a",
+    "label": "غ",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/غ.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ف.m4a",
+    "label": "ف",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ف.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ق.m4a",
+    "label": "ق",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ق.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ك.m4a",
+    "label": "ك",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ك.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ل.m4a",
+    "label": "ل",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ل.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ن.m4a",
+    "label": "ن",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ن.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ه.m4a",
+    "label": "ه",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ه.m4a"
+  },
+  {
+    "audio_path": "data/أنس/و.m4a",
+    "label": "و",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/و.m4a"
+  },
+  {
+    "audio_path": "data/أنس/ي.m4a",
+    "label": "ي",
+    "stage": 1,
+    "speaker": "أنس",
+    "path": "data/أنس/ي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ا.m4a",
+    "label": "ا",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ا.m4a"
+  },
+  {
+    "audio_path": "data/محمد/او.m4a",
+    "label": "او",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/او.m4a"
+  },
+  {
+    "audio_path": "data/محمد/اي.m4a",
+    "label": "اي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/اي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/اَ.m4a",
+    "label": "اا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/اَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ب.m4a",
+    "label": "ب",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ب.m4a"
+  },
+  {
+    "audio_path": "data/محمد/بو.m4a",
+    "label": "بو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/بو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/بي.m4a",
+    "label": "بي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/بي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/بَ.m4a",
+    "label": "با",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/بَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ت.m4a",
+    "label": "ت",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ت.m4a"
+  },
+  {
+    "audio_path": "data/محمد/تو.m4a",
+    "label": "تو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/تو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/تي.m4a",
+    "label": "تي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/تي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/تَ.m4a",
+    "label": "تا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/تَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ث.m4a",
+    "label": "ث",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ث.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ثو.m4a",
+    "label": "ثو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ثو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ثي.m4a",
+    "label": "ثي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ثي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ثَ.m4a",
+    "label": "ثا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ثَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ج.m4a",
+    "label": "ج",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ج.m4a"
+  },
+  {
+    "audio_path": "data/محمد/جو.m4a",
+    "label": "جو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/جو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/جي.m4a",
+    "label": "جي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/جي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/جَ.m4a",
+    "label": "جا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/جَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ح.m4a",
+    "label": "ح",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ح.m4a"
+  },
+  {
+    "audio_path": "data/محمد/حو.m4a",
+    "label": "حو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/حو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/حي.m4a",
+    "label": "حي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/حي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/حَ.m4a",
+    "label": "حا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/حَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/خ.m4a",
+    "label": "خ",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/خ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/خو.m4a",
+    "label": "خو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/خو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/خي.m4a",
+    "label": "خي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/خي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/خَ.m4a",
+    "label": "خا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/خَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/د.m4a",
+    "label": "د",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/د.m4a"
+  },
+  {
+    "audio_path": "data/محمد/دو.m4a",
+    "label": "دو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/دو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/دي.m4a",
+    "label": "دي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/دي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/دَ.m4a",
+    "label": "دا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/دَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ذ.m4a",
+    "label": "ذ",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ذ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ذو.m4a",
+    "label": "ذو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ذو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ذي.m4a",
+    "label": "ذي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ذي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ذَ.m4a",
+    "label": "ذا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ذَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ر.m4a",
+    "label": "ر",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ر.m4a"
+  },
+  {
+    "audio_path": "data/محمد/رو.m4a",
+    "label": "رو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/رو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ري.m4a",
+    "label": "ري",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ري.m4a"
+  },
+  {
+    "audio_path": "data/محمد/رَ.m4a",
+    "label": "را",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/رَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ز.m4a",
+    "label": "ز",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ز.m4a"
+  },
+  {
+    "audio_path": "data/محمد/زو.m4a",
+    "label": "زو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/زو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/زي.m4a",
+    "label": "زي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/زي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/زَ.m4a",
+    "label": "زا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/زَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/س.m4a",
+    "label": "س",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/س.m4a"
+  },
+  {
+    "audio_path": "data/محمد/سو.m4a",
+    "label": "سو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/سو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/سي.m4a",
+    "label": "سي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/سي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/سَ.m4a",
+    "label": "سا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/سَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ش.m4a",
+    "label": "ش",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ش.m4a"
+  },
+  {
+    "audio_path": "data/محمد/شو.m4a",
+    "label": "شو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/شو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/شي.m4a",
+    "label": "شي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/شي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/شَ.m4a",
+    "label": "شا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/شَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ص.m4a",
+    "label": "ص",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ص.m4a"
+  },
+  {
+    "audio_path": "data/محمد/صو.m4a",
+    "label": "صو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/صو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/صي.m4a",
+    "label": "صي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/صي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/صَ.m4a",
+    "label": "صا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/صَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ض.m4a",
+    "label": "ض",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ض.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ضو.m4a",
+    "label": "ضو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ضو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ضي.m4a",
+    "label": "ضي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ضي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ضَ.m4a",
+    "label": "ضا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ضَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ط.m4a",
+    "label": "ط",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ط.m4a"
+  },
+  {
+    "audio_path": "data/محمد/طو.m4a",
+    "label": "طو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/طو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/طي.m4a",
+    "label": "طي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/طي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/طَ.m4a",
+    "label": "طا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/طَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ظ.m4a",
+    "label": "ظ",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ظ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ظو.m4a",
+    "label": "ظو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ظو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ظي.m4a",
+    "label": "ظي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ظي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ظَ.m4a",
+    "label": "ظا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ظَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ع.m4a",
+    "label": "ع",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ع.m4a"
+  },
+  {
+    "audio_path": "data/محمد/عو.m4a",
+    "label": "عو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/عو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/عي.m4a",
+    "label": "عي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/عي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/غ.m4a",
+    "label": "غ",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/غ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/غو.m4a",
+    "label": "غو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/غو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/غي.m4a",
+    "label": "غي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/غي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/غَ.m4a",
+    "label": "غا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/غَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ف.m4a",
+    "label": "ف",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ف.m4a"
+  },
+  {
+    "audio_path": "data/محمد/فو.m4a",
+    "label": "فو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/فو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/في.m4a",
+    "label": "في",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/في.m4a"
+  },
+  {
+    "audio_path": "data/محمد/فَ.m4a",
+    "label": "فا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/فَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ق.m4a",
+    "label": "ق",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ق.m4a"
+  },
+  {
+    "audio_path": "data/محمد/قو.m4a",
+    "label": "قو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/قو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/قي.m4a",
+    "label": "قي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/قي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/قَ.m4a",
+    "label": "قا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/قَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ك.m4a",
+    "label": "ك",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ك.m4a"
+  },
+  {
+    "audio_path": "data/محمد/كو.m4a",
+    "label": "كو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/كو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/كي.m4a",
+    "label": "كي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/كي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/كَ.m4a",
+    "label": "كا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/كَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ل.m4a",
+    "label": "ل",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ل.m4a"
+  },
+  {
+    "audio_path": "data/محمد/لو.m4a",
+    "label": "لو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/لو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/لي.m4a",
+    "label": "لي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/لي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/لَ.m4a",
+    "label": "لا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/لَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/م.m4a",
+    "label": "م",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/م.m4a"
+  },
+  {
+    "audio_path": "data/محمد/مو.m4a",
+    "label": "مو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/مو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/مي.m4a",
+    "label": "مي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/مي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/مَ.m4a",
+    "label": "ما",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/مَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ن.m4a",
+    "label": "ن",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ن.m4a"
+  },
+  {
+    "audio_path": "data/محمد/نو.m4a",
+    "label": "نو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/نو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ني.m4a",
+    "label": "ني",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/ني.m4a"
+  },
+  {
+    "audio_path": "data/محمد/نَ.m4a",
+    "label": "نا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/نَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ه.m4a",
+    "label": "ه",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ه.m4a"
+  },
+  {
+    "audio_path": "data/محمد/هو.m4a",
+    "label": "هو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/هو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/هي.m4a",
+    "label": "هي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/هي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/هَ.m4a",
+    "label": "ها",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/هَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/و.m4a",
+    "label": "و",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/و.m4a"
+  },
+  {
+    "audio_path": "data/محمد/وو.m4a",
+    "label": "وو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/وو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/وي.m4a",
+    "label": "وي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/وي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/وَ.m4a",
+    "label": "وا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/وَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/ي.m4a",
+    "label": "ي",
+    "stage": 1,
+    "speaker": "محمد",
+    "path": "data/محمد/ي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/يو.m4a",
+    "label": "يو",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/يو.m4a"
+  },
+  {
+    "audio_path": "data/محمد/يي.m4a",
+    "label": "يي",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/يي.m4a"
+  },
+  {
+    "audio_path": "data/محمد/يَ.m4a",
+    "label": "يا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/يَ.m4a"
+  },
+  {
+    "audio_path": "data/محمد/َعَ.m4a",
+    "label": "عا",
+    "stage": 2,
+    "speaker": "محمد",
+    "path": "data/محمد/َعَ.m4a"
+  }
+]

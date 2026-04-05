@@ -1,0 +1,19 @@
+# virtual env
+.venv/
+venv/
+env/
+
+# python cache
+__pycache__/
+*.pyc
+
+# data
+data/
+
+# system / editor
+.vscode/
+.DS_Store
+Thumbs.db
+
+# outputs you don't want
+*.zip
